@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CamPolis — Уникальный Minecraft Сервер</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Cam<span>Polis</span></a>
+            <div class="nav-links">
+                <a href="#about">Особенности</a>
+                <a href="#modes">Режимы</a>
+                <a href="#faq">FAQ</a>
+            </div>
+            <a href="#" class="btn-donate"><i class="fa-solid fa-basket-shopping"></i> Донат</a>
+        </div>
+    </nav>
+
+    <!-- Главный экран (Hero) -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title animate-up">Cam<span>Polis</span></h1>
+            <p class="hero-subtitle animate-up">Уникальное выживание без доната и команд. Мир, где всё решают NPC, транспорт и твои навыки.</p>
+            <div class="hero-buttons animate-up">
+                <button class="btn-primary" onclick="copyIP()">
+                    <i class="fa-solid fa-copy"></i> <span id="ip-text">mc.campolis.ru</span>
+                </button>
+            </div>
+            <div class="server-status animate-up">
+                <span class="status-dot"></span>
+                <span class="status-text">Сервер campolis.ru доступен для подключения</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Раздел: Наши Фишки -->
+    <section id="about" class="section about-section">
+        <h2 class="section-title">Наши фишки</h2>
+        <div class="grid features-grid">
+            <div class="card feature-card">
+                <div class="feature-icon"><i class="fa-solid fa-users-gear"></i></div>
+                <h3>Живой город (NPC)</h3>
+                <p>Забудь про скучные команды в чате вроде /spawn или /warp. Все торговцы, квесты и взаимодействия происходят через жителей в центральном городе, где появляются игроки.</p>
+            </div>
+            <div class="card feature-card">
+                <div class="feature-icon"><i class="fa-solid fa-horse"></i></div>
+                <h3>Транспорт решает</h3>
+                <p>Без быстрой телепортации мир становится по-настоящему огромным и неизведанным. Игрокам жизненно необходим транспорт — покупай, арендуй и развивай его для путешествий.</p>
+            </div>
+            <div class="card feature-card">
+                <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <h3>Честная игра</h3>
+                <p>У нас донат не решает! На сервере нельзя купить «креатив» или «админку», которые ломают баланс. Все ресурсы и статус добываются исключительно игровым путем.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Раздел: Режимы игры -->
+    <section id="modes" class="section modes-section">
+        <h2 class="section-title">Игровые режимы</h2>
+        <div class="grid modes-grid">
+            <div class="card mode-card">
+                <div class="mode-image-placeholder survival-bg"></div>
+                <div class="mode-info">
+                    <h3>Classic Survival</h3>
+                    <p>Ванильное выживание в проработанном мире с упором на полное погружение, экономику и живое взаимодействие с NPC-персонажами.</p>
+                    <span class="mode-status status-online">Онлайн</span>
+                </div>
+            </div>
+            <div class="card mode-card">
+                <div class="mode-image-placeholder event-bg"></div>
+                <div class="mode-info">
+                    <h3>100 Игроков</h3>
+                    <p>Масштабные линейные испытания и побеги из бедроковых ловушек в замкнутом мире с сужающимся барьером. Доступ открывается только во время анонсов в ТГ/ДС!</p>
+                    <span class="mode-status status-dev">В разработке</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Раздел: FAQ -->
+    <section id="faq" class="section faq-section">
+        <h2 class="section-title">Часто задаваемые вопросы</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <button class="faq-question">Как начать играть на сервере? <i class="fa-solid fa-chevron-down"></i></button>
+                <div class="faq-answer">
+                    <p>Скопируй наш IP-адрес <strong>mc.campolis.ru</strong>, открой Minecraft, зайди в сетевую игру, добавь сервер и подключайся! Мы ждем тебя на спавне в центральном городе.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">На какой версии работает сервер? <i class="fa-solid fa-chevron-down"></i></button>
+                <div class="faq-answer">
+                    <p>Сервер ориентирован на актуальные и оптимизированные ванильные версии. (Рекомендуется заходить с последней стабильной версии клиента).</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">Как попасть на режим «100 игроков»? <i class="fa-solid fa-chevron-down"></i></button>
+                <div class="faq-answer">
+                    <p>Этот режим запускается сессионно. Мы собираем игроков через наши каналы в Telegram и Discord. Как только объявляется сбор — заходи на сервер и борись за выживание!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал сайта (Footer) -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 CamPolis. Все права защищены. Проект не связан с Mojang AB.</p>
+            <div class="social-links">
+                <a href="#" target="_blank" title="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                <a href="#" target="_blank" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#" target="_blank" title="Discord (Скоро)"><i class="fa-brands fa-discord"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
